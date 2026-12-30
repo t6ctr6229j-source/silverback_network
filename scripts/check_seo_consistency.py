@@ -186,11 +186,12 @@ print("PASS: concise experts snippet and deliberately empty decorative-image alt
 assert "Der Ablauf unserer IT-Vermittlung beginnt mit einem Gespräch" in (ROOT / "vermittlung-bei-silverback.html").read_text(encoding="utf-8")
 
 
-# The editorial contact guide is separate from the unchanged legal declarations.
+# The editorial contact guide is separate from the legal declarations.
+# Snapshot matches the approved 2026-12-20 supervisory board / signatory update (6e38daf).
 import re
 imprint = (ROOT / "impressum.html").read_text(encoding="utf-8")
 legal = imprint.split('<section class="legal-card">', 1)[1].split('<section aria-labelledby="orientierung">', 1)[0].strip()
-assert hashlib.sha256(legal.encode()).hexdigest() == "b473b001be3f1e4de28f49ee86a920138bfd6f59e157ba8df5c98608ee695d1c", "Legal declarations changed"
+assert hashlib.sha256(legal.encode()).hexdigest() == "e8f2c24e40ef294122c6750a0e59ac23d9f3363a7ba304d85ffe7f8373c0362d", "Legal declarations changed"
 assert 'redaktionellen Wegweiser' in imprint
 assert 'Ergänzend zu den Anbieterangaben im Impressum' in imprint
 for target in ['/externe-it-experten', '/it-management-auf-zeit', '/vermittlung-bei-silverback', '/interim-manager-tagessatz', '/#anfrage-formular', '/datenschutz']:
