@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "sap-cutover-testmanager",
+    "title": "Wer koordiniert den SAP-Cutover vor dem Go-live?",
+    "service": "sap-freelancer",
+    "source": "https://help.sap.com/docs/sap-cloud-for-customer/business-configuration-guide/prepare-cutover"
+  },
+  {
+    "slug": "servicenow-cmdb-datenqualitaet",
+    "title": "Wie verbessert man die Datenqualität einer ServiceNow-CMDB?",
+    "service": "servicenow-freelancer",
+    "source": "https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/r_CMDBHealthMetrics.html"
+  },
+  {
+    "slug": "netapp-snapmirror-wiederherstellungstest",
+    "title": "Was muss ein NetApp-SnapMirror-Wiederherstellungstest nachweisen?",
+    "service": "netapp-freelancer",
+    "source": "https://docs.netapp.com/us-en/ontap/data-protection/create-delete-snapmirror-failover-test-task.html"
+  },
+  {
+    "slug": "kubernetes-upgrade-experte",
+    "title": "Welche Erfahrung braucht ein Kubernetes-Experte für ein Cluster-Upgrade?",
+    "service": "freelancer-softwareentwicklung",
+    "source": "https://kubernetes.io/releases/version-skew-policy/"
+  },
+  {
+    "slug": "postgresql-major-upgrade-freelancer",
+    "title": "Wann lohnt sich ein PostgreSQL-Freelancer für ein Major-Upgrade?",
+    "service": "freelancer-softwareentwicklung",
+    "source": "https://www.postgresql.org/docs/current/pgupgrade.html"
+  },
+  {
+    "slug": "verwaltungsportal-barrierefreiheit-test",
+    "title": "Wer prüft die Barrierefreiheit eines Verwaltungsportals vor der Abnahme?",
+    "service": "it-experten-oeffentliche-verwaltung",
+    "source": "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/"
+  },
+  {
+    "slug": "api-migration-schnittstellenarchitekt",
+    "title": "Wann braucht ein API-Migrationsprojekt einen Schnittstellenarchitekten?",
+    "service": "freelancer-softwareentwicklung",
+    "source": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/api-design"
+  },
+  {
+    "slug": "intune-migration-mdm-experte",
+    "title": "Welcher Intune-Experte hilft beim Wechsel von einem bestehenden MDM?",
+    "service": "interim-leitung-it-infrastruktur",
+    "source": "https://learn.microsoft.com/en-us/mem/intune/fundamentals/deployment-guide-intune-setup"
+  },
+  {
+    "slug": "finops-cloudkosten-kostenstellen",
+    "title": "Wie hilft ein FinOps-Experte, Cloudkosten auf Kostenstellen zu verteilen?",
+    "service": "it-strategie-experten",
+    "source": "https://www.finops.org/framework/capabilities/allocation/"
+  },
+  {
+    "slug": "entra-conditional-access-rollout-experte",
+    "title": "Welche Rolle braucht ein Unternehmen für den Entra-Conditional-Access-Rollout?",
+    "service": "interim-leitung-it-infrastruktur",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access"
+  }
+]

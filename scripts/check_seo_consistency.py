@@ -21,6 +21,9 @@ PAGES = ["index.html", "interim-manager-tagessatz.html",
          "it-management-auf-zeit.html", "sap-freelancer.html",
          "freelancer-softwareentwicklung.html"]
 PAGES += [item["slug"] + ".html" for item in json.loads((ROOT / "content-clusters.json").read_text())]
+INSIGHTS = json.loads((ROOT / "insights.json").read_text())
+assert len(INSIGHTS) == 10 and len({x["slug"] for x in INSIGHTS}) == 10
+PAGES += [x["slug"] + ".html" for x in INSIGHTS]
 LEGAL = ["impressum.html", "datenschutz.html"]
 OWNED_HOSTS = {"wescaleit.com", "www.wescaleit.com", "ciso2hero.com", "www.ciso2hero.com",
                "psoydo.com", "www.psoydo.com", "silverback-network.com", "www.silverback-network.com"}
@@ -229,3 +232,14 @@ print("PASS: only Cloudflare email helper excluded; content and runtime assets a
 assert "Kontakt ohne eingebettetes Formular" in imprint
 assert '<a href="/datenschutz#tally">' in imprint
 assert "Gemeinsames Formular laden" in imprint and "Gemeinsames Formular laden" in (ROOT / "index.html").read_text(encoding="utf-8")
+
+# Separate question-led Insights do not alter the 15 original topic clusters.
+for item in INSIGHTS:
+    route = "/" + item["slug"]
+    page = pages[route]
+    assert route in pages["/externe-it-experten"].links, ("Missing insight discovery link", route)
+    assert "/" + item["service"] in page.links and item["source"] in page.links, route
+    assert "/externe-it-experten#insights" in page.links, route
+    assert any("#anfrage-formular" in href for href in page.links), route
+    assert len(re.sub("<[^>]+>", " ", (ROOT / ROUTES[route]).read_text().split("<main",1)[1].split("</main>",1)[0]).split()) >= 250, route
+print("PASS: 10 standalone question-led Insights with source, service, hub and enquiry links")
