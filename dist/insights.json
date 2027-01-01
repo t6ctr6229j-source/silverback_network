@@ -15,7 +15,7 @@
     "slug": "netapp-snapmirror-wiederherstellungstest",
     "title": "Was muss ein NetApp-SnapMirror-Wiederherstellungstest nachweisen?",
     "service": "netapp-freelancer",
-    "source": "https://docs.netapp.com/us-en/ontap/data-protection/create-delete-snapmirror-failover-test-task.html"
+    "source": "https://thinksystem.lenovofiles.com/storage/help/topic/ontap_data-protection/data-protection.pdf"
   },
   {
     "slug": "kubernetes-upgrade-experte",
